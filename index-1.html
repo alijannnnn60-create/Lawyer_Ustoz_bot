@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>⚖️ Lawyer Ustoz Bot ⚖️</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#fff}
+header{padding:20px;background:#1e293b;text-align:center;font-size:28px;font-weight:bold}
+.hero{padding:24px;text-align:center}
+.card{background:#1e293b;margin:16px;border-radius:16px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.item{background:#334155;padding:16px;border-radius:12px;text-align:center}
+a.btn{display:inline-block;margin-top:20px;padding:14px 22px;background:#2563eb;color:#fff;text-decoration:none;border-radius:10px}
+footer{text-align:center;padding:18px;color:#cbd5e1}
+input{width:100%;padding:12px;border-radius:10px;border:none}
+</style>
+</head>
+<body>
+<header>⚖️ Lawyer Ustoz Bot ⚖️</header>
+<section class="hero">
+<h2>Xush kelibsiz!</h2>
+<p>Ushbu bot <b>Muhammadali Israilovich</b> tomonidan yaratilgan bo‘lib, ushbu bot yordamida qonunchilik hujjatlari, Konstitutsiya, Davlat va huquq asoslari, maktab darsliklari, aforizmlar, atamalar, hikmatli so‘zlar va yilnomalar bilan tanishishingiz mumkin.</p>
+<input id="qidiruv" placeholder="Qidirish...">
+<a class="btn" href="https://t.me/lawyer_ustoz_bot">🤖 @lawyer_ustoz_bot</a>
+</section>
+<div class="card">
+<h3>Bo'limlar</h3>
+<div class="grid" id="grid">
+<div class="item">📜 Qonunchilik hujjatlari</div>
+<div class="item">📖 Konstitutsiya</div>
+<div class="item">⚖️ Davlat va huquq asoslari</div>
+<div class="item">🏫 Darsliklar</div>
+<div class="item">📚 Atamalar</div>
+<div class="item">💬 Aforizmlar</div>
+<div class="item">✨ Hikmatli so'zlar</div>
+<div class="item">🗓️ Yilnomalar</div>
+</div>
+</div>
+<footer>© 2026 Muhammadali Israilovich</footer>
+<script>
+const s=document.getElementById('qidiruv');
+s.oninput=()=>{const v=s.value.toLowerCase();
+document.querySelectorAll('.item').forEach(i=>i.style.display=i.innerText.toLowerCase().includes(v)?'block':'none');};
+if(window.Telegram&&Telegram.WebApp){Telegram.WebApp.ready();}
+</script>
+</body>
+</html>
